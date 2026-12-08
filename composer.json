@@ -1,0 +1,15 @@
+{
+  "name": "louis-lau/renovate-composer-vcs-v-prefix",
+  "description": "Minimal reproduction: Renovate doubles the v prefix of a Composer vcs dependency",
+  "license": "MIT",
+  "repositories": [
+    {
+      "name": "vlucas/phpdotenv",
+      "type": "vcs",
+      "url": "https://github.com/vlucas/phpdotenv"
+    }
+  ],
+  "require": {
+    "vlucas/phpdotenv": "v5.6.0"
+  }
+}
